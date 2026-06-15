@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <title>Registration Confirmation</title>
+  <link rel="stylesheet" th:href="@{/style.css}">
+</head>
+
+<body>
+
+<div class="container">
+
+  <h1>Registration Successful!</h1>
+  <p class="subtitle">
+    Your registration has been submitted successfully.
+  </p>
+
+  <div class="result-card">
+
+    <p>
+      <strong> Name:</strong>
+      <span th:text="${student.name}"></span>
+    </p>
+
+    <p>
+      <strong> Email:</strong>
+      <span th:text="${student.email}"></span>
+    </p>
+
+    <p>
+      <strong>Course:</strong>
+      <span th:text="${student.course}"></span>
+    </p>
+
+    <p>
+      <strong> Level:</strong>
+      <span th:text="${student.level}"></span>
+    </p>
+
+  </div>
+
+  <a th:href="@{/register}">
+    <button type="button">Register Another Student</button>
+  </a>
+
+</div>
+
+</body>
+</html>
